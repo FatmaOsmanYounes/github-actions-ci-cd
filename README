@@ -1,0 +1,16 @@
+# GitHub Actions CI/CD Sample
+
+This project demonstrates a simple CI/CD pipeline using GitHub Actions.
+
+## Features
+
+- Automated build on push
+- Node.js setup
+- Dependency installation
+- Build execution
+
+## Tools
+
+- GitHub Actions
+- Node.js
+- CI/CD
